@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 355">
+<rect width="780" height="355" fill="#102338" rx="14"/>
+<g font-family="sans-serif" fill="#eff6ff" font-size="16">
+<text x="28" y="40" font-size="23" font-weight="bold">Nepal Telecom  /  4G signal strength</text>
+<text x="28" y="69">Kathmandu Valley  ·  September 2026  ·  Share of sampled readings</text>
+<text x="28" y="109">-125 to -105 dBm</text>
+<rect x="190" y="94" width="22.043750277321738" height="18" rx="3" fill="#ffc477"/>
+<text x="595" y="109">414</text>
+<text x="750" text-anchor="end" y="109">1.84%</text>
+<text x="28" y="152">-105 to -95 dBm</text>
+<rect x="190" y="137" width="186.57319075298398" height="18" rx="3" fill="#ffc477"/>
+<text x="595" y="152">3,504</text>
+<text x="750" text-anchor="end" y="152">15.55%</text>
+<text x="28" y="195">-95 to -87 dBm</text>
+<rect x="190" y="180" width="266.3353596308293" height="18" rx="3" fill="#54d7c5"/>
+<text x="595" y="195">5,002</text>
+<text x="750" text-anchor="end" y="195">22.19%</text>
+<text x="28" y="238">-87 to -77 dBm</text>
+<rect x="190" y="223" width="349.55850379376136" height="18" rx="3" fill="#54d7c5"/>
+<text x="595" y="238">6,565</text>
+<text x="750" text-anchor="end" y="238">29.13%</text>
+<text x="28" y="281">-77 to -20 dBm</text>
+<rect x="190" y="266" width="375.4891955451036" height="18" rx="3" fill="#54d7c5"/>
+<text x="595" y="281">7,052</text>
+<text x="750" text-anchor="end" y="281">31.29%</text>
+<text x="28" y="330" fill="#bcd0df">NTA §5.1.4.3  ·  Orange marks the two bins on the weaker side of −95 dBm.</text></g></svg>

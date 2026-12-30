@@ -1,0 +1,6 @@
+metric,numerator,denominator,percent
+RSRP split at -105 dBm,22123,22537,98.16
+RSRP split at -95 dBm,18619,22537,82.62
+RSRP split at -87 dBm,13617,22537,60.42
+RSRP split at -77 dBm,7052,22537,31.29
+Handover success,1905,1928,98.81
